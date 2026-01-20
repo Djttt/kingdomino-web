@@ -1,0 +1,5 @@
+{
+  "name": "Kingdomino Web",
+  "description": "A web adaptation of the board game Kingdomino. Build your 5x5 kingdom, match terrains, and maximize your score in this strategic tile-placement game.",
+  "requestFramePermissions": []
+}
